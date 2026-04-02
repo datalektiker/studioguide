@@ -1,0 +1,100 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "back": "Back",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "untitled": "Untitled"
+  },
+  "nav": {
+    "canvas": "Diagram",
+    "guide": "Guide",
+    "settings": "Settings",
+    "logout": "Log out"
+  },
+  "setup": {
+    "title": "Welcome to Studioguide",
+    "description": "Configure your installation and register your passkey.",
+    "workspaceName": "Workspace name",
+    "workspaceNamePlaceholder": "e.g. Studio Falköping",
+    "registerPasskey": "Register passkey",
+    "registering": "Registering...",
+    "success": "Setup complete! You are now logged in."
+  },
+  "login": {
+    "title": "Log in",
+    "description": "Log in with your passkey.",
+    "loginWithPasskey": "Log in with passkey",
+    "loggingIn": "Logging in...",
+    "noSetup": "No credentials found. Do you want to",
+    "setupLink": "set up this instance?"
+  },
+  "dashboard": {
+    "title": "Projects",
+    "newProject": "New project",
+    "noProjects": "No projects yet. Create one to get started.",
+    "lastUpdated": "Last updated"
+  },
+  "project": {
+    "name": "Project name",
+    "namePlaceholder": "e.g. Studio Falköping",
+    "description": "Description",
+    "descriptionPlaceholder": "Describe what this project documents...",
+    "create": "Create project",
+    "edit": "Edit project",
+    "delete": "Delete project",
+    "deleteConfirm": "Are you sure you want to delete this project? This action cannot be undone.",
+    "sharing": "Sharing",
+    "sharingEnabled": "Sharing enabled",
+    "sharingDisabled": "Sharing disabled",
+    "publicUrl": "Public URL"
+  },
+  "canvas": {
+    "untitledCanvas": "Untitled canvas",
+    "addDevice": "Add device",
+    "devices": "Devices",
+    "signalTypes": "Signal types",
+    "signalPaths": "Signal paths",
+    "properties": "Properties",
+    "label": "Name",
+    "model": "Model",
+    "notes": "Notes",
+    "signalType": "Signal type",
+    "direction": "Direction",
+    "forward": "One-way →",
+    "backward": "One-way ←",
+    "both": "Bidirectional",
+    "none": "No arrow",
+    "autoSaved": "Saved",
+    "saving": "Saving..."
+  },
+  "guide": {
+    "untitledSection": "Untitled section",
+    "addSection": "Add section",
+    "deleteSection": "Delete section",
+    "sectionTitle": "Title",
+    "autoSaved": "Saved",
+    "saving": "Saving..."
+  },
+  "share": {
+    "diagram": "Diagram",
+    "guide": "Guide",
+    "noContent": "No content published yet."
+  },
+  "settings": {
+    "title": "Settings",
+    "workspaceName": "Workspace name",
+    "logo": "Logo",
+    "uploadLogo": "Upload logo",
+    "theme": "Theme",
+    "themeSystem": "System",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "language": "Language",
+    "saved": "Settings saved"
+  }
+}

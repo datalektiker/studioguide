@@ -1,0 +1,100 @@
+{
+  "common": {
+    "save": "Spara",
+    "cancel": "Avbryt",
+    "delete": "Ta bort",
+    "edit": "Redigera",
+    "create": "Skapa",
+    "back": "Tillbaka",
+    "loading": "Laddar...",
+    "error": "Något gick fel",
+    "untitled": "Namnlöst"
+  },
+  "nav": {
+    "canvas": "Diagram",
+    "guide": "Guide",
+    "settings": "Inställningar",
+    "logout": "Logga ut"
+  },
+  "setup": {
+    "title": "Välkommen till Studioguide",
+    "description": "Konfigurera din installation och registrera din passkey.",
+    "workspaceName": "Namn på arbetsytan",
+    "workspaceNamePlaceholder": "t.ex. Studio Falköping",
+    "registerPasskey": "Registrera passkey",
+    "registering": "Registrerar...",
+    "success": "Installation klar! Du är nu inloggad."
+  },
+  "login": {
+    "title": "Logga in",
+    "description": "Logga in med din passkey.",
+    "loginWithPasskey": "Logga in med passkey",
+    "loggingIn": "Loggar in...",
+    "noSetup": "Inga uppgifter hittades. Vill du",
+    "setupLink": "konfigurera instansen?"
+  },
+  "dashboard": {
+    "title": "Projekt",
+    "newProject": "Nytt projekt",
+    "noProjects": "Inga projekt ännu. Skapa ett för att komma igång.",
+    "lastUpdated": "Senast uppdaterad"
+  },
+  "project": {
+    "name": "Projektnamn",
+    "namePlaceholder": "t.ex. Studio Falköping",
+    "description": "Beskrivning",
+    "descriptionPlaceholder": "Beskriv vad projektet dokumenterar...",
+    "create": "Skapa projekt",
+    "edit": "Redigera projekt",
+    "delete": "Ta bort projekt",
+    "deleteConfirm": "Är du säker på att du vill ta bort detta projekt? Åtgärden kan inte ångras.",
+    "sharing": "Delning",
+    "sharingEnabled": "Delning aktiverad",
+    "sharingDisabled": "Delning avaktiverad",
+    "publicUrl": "Publik URL"
+  },
+  "canvas": {
+    "untitledCanvas": "Namnlös canvas",
+    "addDevice": "Lägg till enhet",
+    "devices": "Enheter",
+    "signalTypes": "Signaltyper",
+    "signalPaths": "Signalvägar",
+    "properties": "Egenskaper",
+    "label": "Namn",
+    "model": "Modell",
+    "notes": "Anteckningar",
+    "signalType": "Signaltyp",
+    "direction": "Riktning",
+    "forward": "Enkelriktad →",
+    "backward": "Enkelriktad ←",
+    "both": "Dubbelriktad",
+    "none": "Ingen pil",
+    "autoSaved": "Sparat",
+    "saving": "Sparar..."
+  },
+  "guide": {
+    "untitledSection": "Namnlös sektion",
+    "addSection": "Lägg till sektion",
+    "deleteSection": "Ta bort sektion",
+    "sectionTitle": "Rubrik",
+    "autoSaved": "Sparat",
+    "saving": "Sparar..."
+  },
+  "share": {
+    "diagram": "Diagram",
+    "guide": "Guide",
+    "noContent": "Inget innehåll publicerat ännu."
+  },
+  "settings": {
+    "title": "Inställningar",
+    "workspaceName": "Arbetsytans namn",
+    "logo": "Logotyp",
+    "uploadLogo": "Ladda upp logotyp",
+    "theme": "Tema",
+    "themeSystem": "System",
+    "themeLight": "Ljust",
+    "themeDark": "Mörkt",
+    "language": "Språk",
+    "saved": "Inställningar sparade"
+  }
+}

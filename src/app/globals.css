@@ -1,26 +1,75 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Studioguide light theme */
+  --background: #fafaf8;
+  --surface: #ffffff;
+  --border: #e2e0d8;
+  --foreground: #2c2c2a;
+  --foreground-2: #6b6a66;
+  --foreground-3: #9c9a92;
+  --accent: #534AB7;
+  --accent-foreground: #ffffff;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #1a1a18;
+    --surface: #242422;
+    --border: #3a3a36;
+    --foreground: #e8e7e3;
+    --foreground-2: #a8a7a2;
+    --foreground-3: #6b6a66;
+    --accent: #7B72D8;
+    --accent-foreground: #ffffff;
   }
+}
+
+[data-theme="light"] {
+  --background: #fafaf8;
+  --surface: #ffffff;
+  --border: #e2e0d8;
+  --foreground: #2c2c2a;
+  --foreground-2: #6b6a66;
+  --foreground-3: #9c9a92;
+  --accent: #534AB7;
+  --accent-foreground: #ffffff;
+}
+
+[data-theme="dark"] {
+  --background: #1a1a18;
+  --surface: #242422;
+  --border: #3a3a36;
+  --foreground: #e8e7e3;
+  --foreground-2: #a8a7a2;
+  --foreground-3: #6b6a66;
+  --accent: #7B72D8;
+  --accent-foreground: #ffffff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-foreground: var(--foreground);
+  --color-foreground-2: var(--foreground-2);
+  --color-foreground-3: var(--foreground-3);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  /* Signal type colors */
+  --color-signal-hdmi: #D85A30;
+  --color-signal-sdi: #185FA5;
+  --color-signal-ethernet: #1D9E75;
+  --color-signal-usb: #7F77DD;
+  --color-signal-xlr: #D4537E;
+  --color-signal-dante: #0F6E56;
+  --color-signal-control: #9c9a92;
+  --color-signal-fiber: #BA7517;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: system-ui, -apple-system, sans-serif;
 }
